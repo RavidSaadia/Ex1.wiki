@@ -1,1 +1,1 @@
-Welcome to the Ex1 wiki!
+Welcome to the undirected-weighted-graph wiki!
